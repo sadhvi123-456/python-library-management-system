@@ -1,0 +1,20 @@
+# =====================================================
+# Library Management System – Requirements
+# =====================================================
+# This project is developed using Python and does not
+# require any external third-party libraries.
+#
+# All functionalities are implemented using Python's
+# built-in standard library modules.
+#
+# Standard libraries used:
+# - json        : For saving and loading data
+# - datetime    : For handling dates and due dates
+# - os          : For file and directory management
+#
+# Python Version Requirement:
+# Python 3.8 or higher is recommended for smooth
+# execution of this project.
+#
+# No additional installation is required.
+# =====================================================

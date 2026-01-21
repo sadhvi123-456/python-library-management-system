@@ -1,0 +1,29 @@
+Commands to create and use .gitignore directly in your project folder
+
+Step-1:In command prompt
+       cd C:\Users\madan\OneDrive\Desktop\week1project
+Step-2:
+        Create a .gitignore file
+        You can create it using echo in CMD:
+-------
+        echo __pycache__/ > .gitignore
+	echo *.pyc >> .gitignore
+	echo .vscode/ >> .gitignore
+	echo .DS_Store >> .gitignore
+	echo Thumbs.db >> .gitignore
+-------
+Step-3:
+       Explanation:
+       > creates the file and writes the first line.
+       >> appends additional lines to the file.
+Step-4:
+       Check that it’s created
+-------
+      type .gitignore
+-------
+Step-5:
+      __pycache__/
+	*.pyc
+	.vscode/
+	.DS_Store
+	Thumbs.db
